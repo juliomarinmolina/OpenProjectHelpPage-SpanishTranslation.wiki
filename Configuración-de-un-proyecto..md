@@ -1,4 +1,4 @@
-## Configuración de un proyecto.
+# Configuración de un proyecto.
 Cada proyecto puede ser configurado individualmente con diferentes funcionalidades, activándolo o desactivándolo, diferenciando miembros, y configurando roles o flujos de trabajo.
 Dependiendo del tu propio rol podrás o no hacer algunas de estas cosas.
 
