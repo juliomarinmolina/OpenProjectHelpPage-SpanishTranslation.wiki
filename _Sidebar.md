@@ -16,5 +16,17 @@
 * Gestionar tipos de paquetes de trabajo.
 * Gestionar proyectos,
 ### Proyectos.
+* Añadir miembros.
+* Roles y permisos.
 * [Configuración de un proyecto.](https://github.com/juliomarinmolina/OpenProjectHelpPage-SpanishTranslation/wiki/Configuraci%C3%B3n-de-un-proyecto.)
 * [Editar la información de un proyecto](https://github.com/juliomarinmolina/OpenProjectHelpPage-SpanishTranslation/wiki/Editar-la-informaci%C3%B3n-de-un-proyecto.)
+* Activar y desactivar módulos de un proyecto.
+* Copiar un proyecto.
+* Crear una subproyecto.
+* 
+### Paquetes de trabajo.
+* Crear un nuevo paquete de trabajo.
+* Editar y actualizar un paquete de trabajo.
+* Copiar, mover y borrar paquetes de trabajo.
+* Adjuntar documentos a un paquete de trabajo.
+*
