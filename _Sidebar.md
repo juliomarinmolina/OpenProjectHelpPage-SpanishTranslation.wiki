@@ -3,9 +3,9 @@
 * Gestionar tipos de costes.
 * Gestionar plugins.
 * Gestionar 
-* Gestionar tipos de proyectos.
+* [Gestionar Tipos de proyectos.](https://github.com/juliomarinmolina/OpenProjectHelpPage-SpanishTranslation/wiki/Gestionar-tipos-de-proyectos.)
 * Gestionar Colores.
-* Gestionar autentificación LDAP.
+* Gestonar autentificación LDAP.
 * Gestionar enumeraciones.
 * Gestionar flujos de trabajo.
 * Gestionar estado de los paquetes de trabajo.
