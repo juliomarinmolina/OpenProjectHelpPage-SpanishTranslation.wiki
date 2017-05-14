@@ -3,7 +3,7 @@
 * Gestionar tipos de costes.
 * Gestionar plugins.
 * Gestionar 
-* [Gestionar Tipos de proyectos.](https://github.com/juliomarinmolina/OpenProjectHelpPage-SpanishTranslation/wiki/Gestionar-tipos-de-proyectos.)
+* [Gestionar tipos de proyectos.](https://github.com/juliomarinmolina/OpenProjectHelpPage-SpanishTranslation/wiki/Gestionar-tipos-de-proyectos.)
 * Gestionar Colores.
 * Gestonar autentificación LDAP.
 * Gestionar enumeraciones.
@@ -13,7 +13,7 @@
 * Gestionar roles y permisos.
 * Gestionar grupos.
 * Gestionar campos personalizables.
-* Gestionar tipos de paquetes de trabajo.
+* [Gestionar tipos de paquetes de trabajo.](https://github.com/juliomarinmolina/OpenProjectHelpPage-SpanishTranslation/wiki/Gestionar-tipos-de-paquetes-de-trabajo)
 * Gestionar proyectos,
 ### Proyectos.
 * Añadir miembros.
