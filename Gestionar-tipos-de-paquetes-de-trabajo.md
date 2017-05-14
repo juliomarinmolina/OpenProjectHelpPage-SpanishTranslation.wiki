@@ -15,8 +15,9 @@ Una vez clicado en "Nuevo tipo" podras configurar los siguientes campos:
 8. Configuración del formato. Configurar qué atributos de este tipo de paquete de trabajo están activos y cuales se muestran.
 Atributos no activos no serán visualizados.
 Atributos que siempre se muestran, se mostrarán siempre que se abra ese tipo de paquete de trabajo.
-9.
-10.
+Atributos activos, pero no siempre se muestran solo serán visualizados cuando se clica el desplegable "Mostrar todos los atributos"
+9. Especificar en que proyectos estará disponible este tipo de paquete de trabajo
+10. Crear el tipo definido.
  
 
 
