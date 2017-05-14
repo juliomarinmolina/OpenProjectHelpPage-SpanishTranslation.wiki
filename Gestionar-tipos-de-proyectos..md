@@ -1,7 +1,7 @@
 # Gestionar tipos de proyectos.
 Tienes que ser administrador para esto.
 
-En Openproject puedes tener diferentes tipos de proyectos, esto te permitirá categorizar proyectos. Estos son usado en líneas de tiempo para "criterios de segundo agrupamiento" ¿?
+En Openproject puedes tener diferentes tipos de proyectos, esto te permitirá categorizar proyectos. Estos son usado en [líneas de tiempo](https://www.openproject.org/help/timelines/) para "criterios de segundo agrupamiento" ¿?
 
 Los tipos de proyectos pueden ser gestionados como administrador, desde el desplegable "Administración" que se encuentra en tu avatar. Y después en el menú abajo a la izquierda: "Tipos de proyectos". Aquí podrás ver y crear diferentes tipos de proyectos.
 
