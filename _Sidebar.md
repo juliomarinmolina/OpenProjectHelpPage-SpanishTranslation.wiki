@@ -11,7 +11,7 @@
 * Gestionar estado de los paquetes de trabajo.
 * [Gestionar usuarios.](https://github.com/juliomarinmolina/OpenProjectHelpPage-SpanishTranslation/wiki/Gestionar-Usuarios)
 * [Gestionar roles y permisos.](https://github.com/juliomarinmolina/OpenProjectHelpPage-SpanishTranslation/wiki/Gestionar-Roles-y-Permisos)
-* Gestionar grupos.
+* [Gestionar grupos.](https://github.com/juliomarinmolina/OpenProjectHelpPage-SpanishTranslation/wiki/Gestionar-Grupos)
 * Gestionar campos personalizables.
 * [Gestionar tipos de paquetes de trabajo.](https://github.com/juliomarinmolina/OpenProjectHelpPage-SpanishTranslation/wiki/Gestionar-tipos-de-paquetes-de-trabajo)
 * Gestionar proyectos,
