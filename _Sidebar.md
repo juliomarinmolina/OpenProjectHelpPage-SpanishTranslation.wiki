@@ -9,7 +9,7 @@
 * Gestionar enumeraciones.
 * Gestionar flujos de trabajo.
 * Gestionar estado de los paquetes de trabajo.
-* Gestionar usuarios.
+* [Gestionar usuarios.](https://github.com/juliomarinmolina/OpenProjectHelpPage-SpanishTranslation/wiki/Gestionar-Usuarios)
 * Gestionar roles y permisos.
 * Gestionar grupos.
 * Gestionar campos personalizables.
